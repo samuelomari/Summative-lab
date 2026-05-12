@@ -1,0 +1,36 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Headphones",
+      "price": 79.99,
+      "category": "Electronics",
+      "description": "High-quality wireless headphones with noise cancellation.",
+      "stock": 25
+    },
+    {
+      "id": "2",
+      "name": "Running Shoes",
+      "price": 59.99,
+      "category": "Footwear",
+      "description": "Lightweight running shoes for all terrains.",
+      "stock": 40
+    },
+    {
+      "id": "3",
+      "name": "Coffee Maker",
+      "price": 49.99,
+      "category": "Kitchen",
+      "description": "12-cup programmable coffee maker with auto shut-off.",
+      "stock": 15
+    },
+    {
+      "id": "4",
+      "name": "Yoga Mat",
+      "price": 29.99,
+      "category": "Fitness",
+      "description": "Non-slip eco-friendly yoga mat, 6mm thick.",
+      "stock": 60
+    }
+  ]
+}
